@@ -3,7 +3,7 @@
 > A verified, curated resource for international students seeking funding to study in the United States — now with an **interactive College Value Dashboard** (cost vs outcome).
 
 [![Live Dashboard](https://img.shields.io/badge/Live-Dashboard-6C5CFF?style=for-the-badge)](https://flynntaggart26.github.io/path-to-usa-scholarships/)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-September%202026-blue)](https://github.com/your-username/us-scholarship-guide)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-September%202026-blue)](https://github.com/Flynntaggart26/path-to-usa-scholarships)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 [![Status](https://img.shields.io/badge/Status-Active-brightgreen)]()
 
