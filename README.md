@@ -4,6 +4,12 @@ A research companion for international students exploring universities and fundi
 
 [Explore the site](https://flynntaggart26.github.io/path-to-usa-scholarships/) · [Read the guide](GU%C4%B0DE.md) · [Sources](SOURCES.md)
 
+## Why I created this
+
+I want to study abroad, and I created this resource to support other people with the same goal. I hope it gives them another starting point for exploring U.S. universities and funding opportunities.
+
+I used DeepSeek to help research information for the project. AI-assisted research can contain mistakes or become outdated, so readers should check each opportunity, eligibility requirement and deadline with the relevant university or program.
+
 ## What is inside
 
 - A searchable directory of 35 universities, with links to their websites.
